@@ -8,6 +8,9 @@ public class Main{
         System.out.println("output from java program!");
         System.out.println(new Date());
         System.out.println("End of java program");
+        System.out.println("startof students");
+        System.out.println("creating student object");
+        
 
     }
 }
